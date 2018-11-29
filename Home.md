@@ -53,7 +53,7 @@ https://github.com/locaweb/heartcheck/wiki/Endpoint-Json
     * To check if the app is up and running
 * `[host]/monitoring/inspect`
     * To get app's general information (name, etc) and dependencies list
-    * It runs no actual check, it's intended for infrastructure crawling support
+    * It runs no actual check, it's intended for infrastructure crawling purposes
 
 ## How to use
 
